@@ -1,25 +1,25 @@
 key,value
-latest_trade_date,2026-12-08
-schedule_ref_date,2026-12-08
+latest_trade_date,2026-12-09
+schedule_ref_date,2026-12-09
 front_month_summary,"CLF27 (Jan 2027, expires 2026-12-22)"
-last_updated,2026-12-08 07:48:13
-status_msg,Loaded NYMEX WTI dataset (Latest EOD: 2026-12-08 | Last Updated: 2026-12-08 07:48:13).
+last_updated,2026-12-09 06:55:06
+status_msg,Loaded NYMEX WTI dataset (Latest EOD: 2026-12-09 | Last Updated: 2026-12-09 06:55:06).
 curve_chart_title,NYMEX WTI Crude Oil (CL) Forward Curve
 curve_y_label,Settlement Price (USD)
 curve_x_label,Forward Tenor
 vol_chart_title_1,Volume
-vol_chart_title_2,End-of-day data per 2026-12-08
+vol_chart_title_2,End-of-day data per 2026-12-09
 vol_y_label_linear_1,Volume
 vol_y_label_linear_2,'000 Contracts
 vol_y_label_log10_1,Volume
 vol_y_label_log10_2,log10(Contracts)
 n_curves,7
 price_y_ticks,70|75|80|85|90|95|100
-price_y_ticks_py,261.78|231.16|200.54|169.92|139.30|108.68|78.06
-vol_lin_y_ticks,0|2|4|6|8|10|12|14|16|18
-vol_lin_y_ticks_py,232.00|213.65|195.29|176.94|158.58|140.23|121.87|103.52|85.16|66.81
+price_y_ticks_py,262.06|231.39|200.73|170.07|139.41|108.74|78.08
+vol_lin_y_ticks,0|2|4|6|8|10|12
+vol_lin_y_ticks_py,232.00|204.83|177.65|150.48|123.31|96.14|68.96
 vol_log_y_ticks,0|1|2|3|4
-vol_log_y_ticks_py,232.00|194.13|156.25|118.38|80.50
+vol_log_y_ticks_py,232.00|192.54|153.08|113.62|74.16
 alphas_0.05,1.0000|0.7243|0.5259|0.3743|0.2512|0.1454|0.0500
 alphas_0.10,1.0000|0.7656|0.5821|0.4331|0.3077|0.1984|0.1000
 alphas_0.15,1.0000|0.7936|0.6240|0.4811|0.3578|0.2487|0.1500

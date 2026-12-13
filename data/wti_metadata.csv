@@ -2,8 +2,8 @@ key,value
 latest_trade_date,2026-12-11
 schedule_ref_date,2026-12-11
 front_month_summary,"CLF27 (Jan 2027, expires 2026-12-22)"
-last_updated,2026-12-12 11:54:46
-status_msg,Loaded NYMEX WTI dataset (Latest EOD: 2026-12-11 | Last Updated: 2026-12-12 11:54:46).
+last_updated,2026-12-13 09:43:30
+status_msg,Loaded NYMEX WTI dataset (Latest EOD: 2026-12-11 | Last Updated: 2026-12-13 09:43:30).
 curve_chart_title,NYMEX WTI Crude Oil (CL) Forward Curve
 curve_y_label,Settlement Price (USD)
 curve_x_label,Forward Tenor
